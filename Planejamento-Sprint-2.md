@@ -11,10 +11,10 @@ Com o objetivo de começar a entender melhor as features a serem implementadas, 
 ## Pareamentos
 
 * Andrew, Fabiana e Gabriela
-* João Pedro e Max
-* Gabriel e Ícaro
-* João Lucas e Paulo
-* Eduardo e Guilherme
+* João Lucas, João Pedro e Max
+* Fabiana e João Lucas
+* Gabriel, Guilherme e Ícaro
+* Eduardo e Paulo
 
 ## Objetivos
 
@@ -22,7 +22,7 @@ Com o objetivo de começar a entender melhor as features a serem implementadas, 
 |:--:|:--:|
 |Elicitação de requisitos (RF/RNF) | Fabiana e João Lucas |
 |Revisão do Docker| Fabiana e João Lucas|
-|Verificar viabilidade técnica do metabase| Gabriel e Ícaro |
+|Verificar viabilidade técnica do metabase| Gabriel Guilherme e Ícaro |
 |Estudo das tecnologias | Todos |
 |Implementação do docker para testes | Eduardo e Paulo |
 |Definir workflow com equipe do guardiões sobre contribuições e PR’s | Todos |
@@ -34,7 +34,7 @@ Com o objetivo de começar a entender melhor as features a serem implementadas, 
 |Issue|Assign|
 |:--:|:--:|
 |Configuração inicial do Pipeline de CI|Andrew, Fabiana e Gabriela|
-|Implementação inicial dos testes|João Pedro e Max|
+|Implementação inicial dos testes|João Lucas, João Pedro e Max|
 
 ### Issues Acrescentadas Durante a Sprint
 
