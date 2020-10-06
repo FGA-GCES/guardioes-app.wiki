@@ -1,0 +1,63 @@
+# Planejamento Sprint 02
+
+Com o objetivo de começar a entender melhor as features a serem implementadas, o time optou, como parte essencial do processo de entendimento e desenho de uma solução, em fazer o estudo das tecnologias de forma que seja embasada em fatores que possam dar sustentação a uma solução arquitetural. Caso seja possível a implementação serão elaborados documentos que apoiem o desenvolvimento, reuniões para levantamento e priorização dos requisitos e planejamento do backlog.
+
+## Tamanho da Sprint
+
+|Início|Término|Duração|
+|:--:|:--:|:--:| 
+|01/10|15/10|10 dias úteis|
+
+## Pareamentos
+
+* Andrew, Fabiana e Gabriela
+* João Pedro e Max
+* Gabriel e Ícaro
+* João Lucas e Paulo
+* Eduardo e Guilherme
+
+## Objetivos
+
+|Issue|Assign|
+|:--:|:--:|
+|Elicitação de requisitos (RF/RNF) | Fabiana e João Lucas |
+|Revisão do Docker| Fabiana e João Lucas|
+|Verificar viabilidade técnica do metabase| Gabriel e Ícaro |
+|Estudo das tecnologias | Todos |
+|Implementação do docker para testes | Eduardo e Paulo |
+|Definir workflow com equipe do guardiões sobre contribuições e PR’s | Todos |
+| Organizar Wiki da disciplina com as issues e planejamento |Fabiana e João Lucas|
+| Proposta de implementação técnica Kibana e Safepath | Gabriel, Guilherme e Ícaro |
+
+### Dívida
+
+|Issue|Assign|
+|:--:|:--:|
+|Configuração inicial do Pipeline de CI|Andrew, Fabiana e Gabriela|
+|Implementação inicial dos testes|João Pedro e Max|
+
+### Issues Acrescentadas Durante a Sprint
+
+- Não houveram acréscimos até o momento
+
+## Papéis
+
+* Equipe de Desenvolvimento: Todos
+* Scrum Master: Fabiana e João Lucas
+* DevOps: Todos
+
+
+## Riscos
+
+|Riscos|Observações|
+|:--:|:--:|
+|Algum membro do grupo pode abandonar a disciplina, forçando o grupo a redistribuir as tarefas. | Weiller e Wictor trancaram a disciplina|
+|O resultado dos estudos de viabilidade técnica pode apontar com inviável a implementação das features. | Não foram positivos. Mostrando uma complexidade maior do que a esperada. |
+|Devido a complexidade de algumas issues, pode ser necessário um tempo de estudo maior do que esperado resultando no atraso da entrega.| Duas issues da sprint 1 atrasaram devido a falta de experiência e familiaridade dos desenvolvedores com o projeto |
+|Um dos integrantes está com suspeita do novo coronavírus e caso de sua situação se agravar ele deve se afastar por um período.| - |
+
+## Histórico de revisão
+
+| Descrição | Autor | Data |
+|:--:|:--:|:--:|
+|Criação do Documento | Fabiana Ribas e João Lucas | 06/10/2020 |
