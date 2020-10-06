@@ -24,3 +24,9 @@
 |:--:|:--:|
 | Configuração inicial do Pipeline de CI | As razões estão especificadas na issue: <br> https://github.com/FGA-GCES/guardioes-api/issues/1 |
 |Implementação inicial dos testes|As razões estão especificadas na issue: <br> https://github.com/FGA-GCES/guardioes-api/issues/5 |
+
+## Histórico de revisão
+
+| Descrição | Autor | Data |
+|:--:|:--:|:--:|
+|Criação do Documento | Fabiana Ribas e João Lucas | 05/10/2020 |
