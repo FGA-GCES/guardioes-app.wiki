@@ -61,4 +61,4 @@ Com o objetivo de começar a entender melhor as features a serem implementadas, 
 | Descrição | Autor | Data |
 |:--:|:--:|:--:|
 |Criação do Documento | Fabiana Ribas e João Lucas | 06/10/2020 |
-|Alteração da data do inicio da sprint definido pelos professores na aula do dia 06/10 | 06/10/2020|
+|Alteração da data do inicio da sprint definido pelos professores na aula do dia 06/10 |João Lucas| 06/10/2020|
