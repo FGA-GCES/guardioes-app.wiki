@@ -55,3 +55,9 @@ Uma reunião do Guardiões da Saúde foi realizada no canal da equipe no Teams e
 
 * <https://github.com/FGA-GCES/guardioes-api/issues/5>
 * <https://github.com/DatabaseCleaner/database_cleaner/issues/554>
+
+## Histórico de revisão
+
+| Descrição | Autor | Data |
+|:--:|:--:|:--:|
+|Criação do Documento | Fabiana Ribas e João Lucas | 13/10/2020 |
