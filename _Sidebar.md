@@ -15,3 +15,4 @@
 * [Reunião 22/09](Reunião-1)
 * [Reunião 01/10](Reunião-2)
 * [Reunião 06/10](Reunião-3)
+* [Reunião 13/10](Reunião-4)
