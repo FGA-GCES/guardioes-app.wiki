@@ -1,4 +1,4 @@
-# Ata de Reunião 22/09
+# Ata de Reunião 01/10
 
 # Chamada
 Uma reunião/Planejamento do Guardiões da Saúde foi realizada no canal da equipe no Teams em 01/10/2020.
@@ -59,4 +59,11 @@ Uma reunião/Planejamento do Guardiões da Saúde foi realizada no canal da equi
 * https://www.elastic.co/guide/en/kibana/current/kibana-role-management.html
 * https://www.elastic.co/guide/en/elasticsearch/reference/current/built-in-roles.html
 * https://www.elastic.co/guide/en/kibana/current/space-rbac-tutorial.html
+
+## Histórico de revisão
+
+| Descrição | Autor | Data |
+|:--:|:--:|:--:|
+|Criação do Documento | Fabiana Ribas e João Lucas | 01/10/2020 |
+
 
