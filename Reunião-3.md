@@ -1,4 +1,4 @@
-# Ata de Reunião 01/10
+# Ata de Reunião 06/10
 
 # Chamada
 Uma reunião/Planejamento do Guardiões da Saúde foi realizada no canal da equipe no Teams em 06/10/2020.
@@ -53,3 +53,9 @@ Uma reunião/Planejamento do Guardiões da Saúde foi realizada no canal da equi
 # Links e Referências
 
 *
+
+## Histórico de revisão
+
+| Descrição | Autor | Data |
+|:--:|:--:|:--:|
+|Criação do Documento | Fabiana Ribas e João Lucas | 22/09/2020 |
