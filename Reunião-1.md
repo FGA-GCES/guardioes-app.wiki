@@ -26,8 +26,6 @@ Uma reunião do Guardiões da Saúde foi realizada no canal da equipe no Teams e
 
 ## Membros Não Participantes
 
-## Guardiões da Saúde:
-
 * Weiller
 
 # Decisões
@@ -70,3 +68,11 @@ Uma reunião do Guardiões da Saúde foi realizada no canal da equipe no Teams e
 * <https://medium.com/@oieduardorabelo/react-native-e-detox-f3e500337ca9>
 * <https://reactnative.dev/docs/testing-overview>
 * <https://github.com/Path-Check/gaen-mobile>
+
+## Histórico de revisão
+
+| Descrição | Autor | Data |
+|:--:|:--:|:--:|
+|Criação do Documento | Fabiana Ribas e João Lucas | 22/09/2020 |
+
+
