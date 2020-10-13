@@ -58,4 +58,4 @@ Uma reunião/Planejamento do Guardiões da Saúde foi realizada no canal da equi
 
 | Descrição | Autor | Data |
 |:--:|:--:|:--:|
-|Criação do Documento | Fabiana Ribas e João Lucas | 22/09/2020 |
+|Criação do Documento | Fabiana Ribas e João Lucas | 06/10/2020 |
