@@ -10,13 +10,14 @@ Com o objetivo de começar a entender melhor as features a serem implementadas, 
 
 ## Pareamentos
 
-* Andrew, Fabiana e Gabriela
-* João Pedro e Max
 * Gabriel e Ícaro
-* João Lucas e Paulo
-* Eduardo e Guilherme
-* Paulo, Eduardo, Guilherme, ícaro e Gabriel
+* Eduardo e Paulo
 * Fabiana e João Lucas
+* Gabriel, Guilherme e Ícaro
+* Paulo, Eduardo, Guilherme, Ícaro e Gabriel
+* Gabriela e Andrew
+* Andrew, Fabiana e Gabriela
+* João Lucas, João Pedro e Max
 
 
 ## Objetivos
