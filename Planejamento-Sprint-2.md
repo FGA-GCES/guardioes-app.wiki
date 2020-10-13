@@ -11,23 +11,27 @@ Com o objetivo de começar a entender melhor as features a serem implementadas, 
 ## Pareamentos
 
 * Andrew, Fabiana e Gabriela
-* João Lucas, João Pedro e Max
+* João Pedro e Max
+* Gabriel e Ícaro
+* João Lucas e Paulo
+* Eduardo e Guilherme
+* Paulo, Eduardo, Guilherme, ícaro e Gabriel
 * Fabiana e João Lucas
-* Gabriel, Guilherme e Ícaro
-* Eduardo e Paulo
+
 
 ## Objetivos
 
 |Issue|Assign|
 |:--:|:--:|
-|Elicitação de requisitos (RF/RNF) | Fabiana e João Lucas |
-|Revisão do Docker| Fabiana e João Lucas|
-|Verificar viabilidade técnica do metabase| Gabriel Guilherme e Ícaro |
-|Estudo das tecnologias | Todos |
-|Implementação do docker para testes | Eduardo e Paulo |
+|Verificar viabilidade técnica do metabase| Gabriel e Ícaro|
+|Estudo das tecnologias| Todos|
+|Implementação do docker para testes| Eduardo e Paulo |
 |Definir workflow com equipe do guardiões sobre contribuições e PR’s | Todos |
 | Organizar Wiki da disciplina com as issues e planejamento |Fabiana e João Lucas|
 | Proposta de implementação técnica Kibana e Safepath | Gabriel, Guilherme e Ícaro |
+| Proposta de implementação técnica MetaBase e Safepath | Paulo, Eduardo, Guilherme, Ícaro e Gabriel |
+| Atualizar READ.ME do Guardiões-web | Fabiana e João Lucas |
+| Configurar CI do Guardiões-Web | Gabriela e Andrew |
 
 ### Dívida
 
@@ -54,7 +58,9 @@ Com o objetivo de começar a entender melhor as features a serem implementadas, 
 |Algum membro do grupo pode abandonar a disciplina, forçando o grupo a redistribuir as tarefas. | Weiller e Wictor trancaram a disciplina|
 |O resultado dos estudos de viabilidade técnica pode apontar com inviável a implementação das features. | Não foram positivos. Mostrando uma complexidade maior do que a esperada. |
 |Devido a complexidade de algumas issues, pode ser necessário um tempo de estudo maior do que esperado resultando no atraso da entrega.| Duas issues da sprint 1 atrasaram devido a falta de experiência e familiaridade dos desenvolvedores com o projeto |
-|Um dos integrantes está com suspeita do novo coronavírus e caso de sua situação se agravar ele deve se afastar por um período.| - |
+|Um dos integrantes está com suspeita do novo coronavírus e caso de sua situação se agravar ele deve se afastar por um período.| Algumas issue da sprint 1 atrasaram devido a falta de experiência e familiaridade dos desenvolvedores com o projeto |
+Um dos integrantes está com suspeita do novo coronavírus e caso de sua situação se agravar ele deve se afastar por um período.|Um aluno está com suspeita |
+Equipe de mantenedores não conseguir testar a proposta do metabase| - |
 
 ## Histórico de revisão
 
