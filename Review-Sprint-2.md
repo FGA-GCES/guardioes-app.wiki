@@ -26,7 +26,7 @@
 
 |Tarefa| Razão|
 |:--:|:--:|
-| Definir workflow com equipe do guardiões sobre contribuições e PR’s | |
+| Definir workflow com equipe do guardiões sobre contribuições e PR’s | Até o momento não conseguimos conversar com a equipe com muito outros membros dos Guardiões, a previsto teremos uma reunião com o stakeholder na quinta 15/10. Esperamos definir o workflow na circunstâncias aceitáveis tanto da equipe quanto da equipe de GCES |
 |Configurar CI do Guardiões-Web | |
 | Configuração inicial do Pipeline de CI | |
 | Implementação inicial dos testes| |
