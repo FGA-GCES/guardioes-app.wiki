@@ -29,10 +29,11 @@
 | Definir workflow com equipe do guardiões sobre contribuições e PR’s | Até o momento não conseguimos conversar com a equipe com muito outros membros dos Guardiões, a previsto teremos uma reunião com o stakeholder na quinta 15/10. Esperamos definir o workflow na circunstâncias aceitáveis tanto da equipe quanto da equipe de GCES |
 |Configurar CI do Guardiões-Web | |
 | Configuração inicial do Pipeline de CI | |
-| Implementação inicial dos testes| |
+| Implementação inicial dos testes | Não conseguimos resolver os erros relacionados aos primeiros testes do Back-End, impedindo a realização do restante |
 
 ## Histórico de revisão
 
 | Descrição | Autor | Data |
 |:--:|:--:|:--:|
 |Criação do Documento | João Lucas | 15/10/2020 |
+|Adição da razão da não conclusão da implementação inicial dos testes | João Pedro | 15/10/2020 |
