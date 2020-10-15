@@ -29,7 +29,6 @@ Com o objetivo de começar a entender melhor as features a serem implementadas, 
 |Implementação do docker para testes| Eduardo e Paulo |
 |Definir workflow com equipe do guardiões sobre contribuições e PR’s | Todos |
 | Organizar Wiki da disciplina com as issues e planejamento |Fabiana e João Lucas|
-| Proposta de implementação técnica Kibana e Safepath | Gabriel, Guilherme e Ícaro |
 | Proposta de implementação técnica MetaBase e Safepath | Paulo, Eduardo, Guilherme, Ícaro e Gabriel |
 | Atualizar READ.ME do Guardiões-web | Fabiana e João Lucas |
 | Configurar CI do Guardiões-Web | Gabriela e Andrew |
