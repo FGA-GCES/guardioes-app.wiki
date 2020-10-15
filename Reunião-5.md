@@ -30,6 +30,8 @@ Uma reunião do Guardiões da Saúde foi realizada no canal da equipe no Teams e
 
 * Ajudaremos na implantação dos dashboards, focando principalmente no front-end da aplicação web, na parte de fazer a parte dos gráficos utilizando o metabase. 
 * Continuaremos no executando tarefas de configuração e evolução de software livre, trabalhando ainda com configuração de docker, deploy, CI, documentação e testes.
+* Faremos também feedbacks em questão de templates, issues, tags e etc.
+* Criar documento de contribuição
 * Teremos reuniões rápidas toda semana a princípio com o João Gabriel, um dos desenvolvedores do Guardiões.
 
 # Assuntos Novos
