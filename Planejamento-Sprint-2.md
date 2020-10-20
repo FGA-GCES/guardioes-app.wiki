@@ -57,7 +57,6 @@ Com o objetivo de começar a entender melhor as features a serem implementadas, 
 |Algum membro do grupo pode abandonar a disciplina, forçando o grupo a redistribuir as tarefas. | Weiller e Wictor trancaram a disciplina|
 |O resultado dos estudos de viabilidade técnica pode apontar com inviável a implementação das features. | Não foram positivos. Mostrando uma complexidade maior do que a esperada. |
 |Devido a complexidade de algumas issues, pode ser necessário um tempo de estudo maior do que esperado resultando no atraso da entrega.| Duas issues da sprint 1 atrasaram devido a falta de experiência e familiaridade dos desenvolvedores com o projeto |
-|Um dos integrantes está com suspeita do novo coronavírus e caso de sua situação se agravar ele deve se afastar por um período.| Algumas issue da sprint 1 atrasaram devido a falta de experiência e familiaridade dos desenvolvedores com o projeto |
 Um dos integrantes está com suspeita do novo coronavírus e caso de sua situação se agravar ele deve se afastar por um período.|Um aluno está com suspeita |
 Equipe de mantenedores não conseguir testar a proposta do metabase| - |
 
