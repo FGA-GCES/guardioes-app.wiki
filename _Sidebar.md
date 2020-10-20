@@ -10,6 +10,11 @@
 * [Planejamento](Planejamento-Sprint-2)
 * [Review](Review-Sprint-2)
 
+## Sprint 3
+
+* [Planejamento](Planejamento-Sprint-3)
+* [Review](Review-Sprint-3)
+
 # Reuniões
 
 * [Reunião 22/09](Reunião-1)
