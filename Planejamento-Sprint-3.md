@@ -18,16 +18,18 @@ Criaremos um documento de contribuição e teremos reuniões rápidas toda seman
 
 |Issue|Assign|
 |:--:|:--:|
-|Criar documento de contribuição | |
-|Estudo do metabase | Todos |
-|Integrar o metabase | |
+| Criar documento de contribuição | |
+| Estudo do metabase | Todos |
+| Integrar o metabase | Ícaro |
+| Contribuir com o que já feito até o momento no repositório do Guardiões | |
+|  | |
 
 ### Dívida
 
 |Issue|Assign|
 |:--:|:--:|
-|Configuração inicial da Pipeline de CI da API | |
-|Implementação inicial dos testes | |
+|Configuração inicial da Pipeline de CI da API | Andrew |
+|Implementação inicial dos testes | Eduardo Yoshida, João Pedro e Max |
 
 ### Issues Acrescentadas Durante a Sprint
 
