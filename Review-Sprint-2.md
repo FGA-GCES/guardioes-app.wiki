@@ -5,12 +5,14 @@
 |Verificar viabilidade técnica do metabase| :white_check_mark: |
 | Estudo das tecnologias | :white_check_mark: |
 | Implementação do docker para testes | :white_check_mark: |
-| Definir workflow com equipe do guardiões sobre contribuições e PR’s| :x: |
+| Definir workflow com equipe do guardiões sobre contribuições e PR’s| :white_check_mark:* |
 | Organizar Wiki da disciplina com as issues e planejamento  | :white_check_mark: |
 | Proposta de implementação técnica MetaBase e Safepath | :white_check_mark: |
 | Configurar CI do Guardiões-Web e App | :white_check_mark: |
 | Configuração inicial da Pipeline de CI da API | :x: |
 | Implementação inicial dos testes |  :x: |
+
+* A definição do workflow acabou sendo realizada durante a reunião com os mantenedores do Guardiões, com isso foi concluída após a review com os professores no dia 15/10.
 
 # O que foi feito?
 
