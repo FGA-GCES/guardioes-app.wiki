@@ -21,6 +21,7 @@ Criaremos um documento de contribuição e teremos reuniões rápidas toda seman
 | Criar documento de contribuição | Todos |
 | Estudo do metabase | Todos |
 | Integrar o metabase | Ícaro |
+| Começar fazer o front do design de gráficos |
 | Contribuir com o que já feito até o momento no repositório do Guardiões | Todos |
 | Ordenação e organização da Aba dicas de Saúde no aplicativo | |
 | Refatoração na navegação do app | |
