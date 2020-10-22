@@ -18,11 +18,14 @@ Criaremos um documento de contribuição e teremos reuniões rápidas toda seman
 
 |Issue|Assign|
 |:--:|:--:|
-| Criar documento de contribuição | |
+| Criar documento de contribuição | Todos |
 | Estudo do metabase | Todos |
 | Integrar o metabase | Ícaro |
-| Contribuir com o que já feito até o momento no repositório do Guardiões | |
-|  | |
+| Contribuir com o que já feito até o momento no repositório do Guardiões | Todos |
+| Ordenação e organização da Aba dicas de Saúde no aplicativo | |
+| Refatoração na navegação do app | |
+| Alerta para novas dicas de saúde | |
+| Variáveis de Ambiente no docker-compose.yml | |
 
 ### Dívida
 
