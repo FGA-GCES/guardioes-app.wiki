@@ -11,8 +11,10 @@ Criaremos um documento de contribuição e teremos reuniões rápidas toda seman
 
 ## Pareamentos
 
-
-
+* Guilherme Marques e Eduardo Yoshida
+* Gabriela e Fabiana
+* João Lucas e Paulo
+* Eduardo Yoshida, João Pedro e Max
 
 ## Objetivos
 
@@ -21,12 +23,12 @@ Criaremos um documento de contribuição e teremos reuniões rápidas toda seman
 | Criar documento de contribuição | Todos |
 | Estudo do metabase | Todos |
 | Integrar o metabase | Ícaro |
-| Gerar dados dos gráficos |
 | Contribuir com o que já feito até o momento no repositório do Guardiões | Todos |
-| Ordenação e organização da Aba dicas de Saúde no aplicativo | |
-| Refatoração na navegação do app | |
-| Alerta para novas dicas de saúde | |
-| Variáveis de Ambiente no docker-compose.yml | |
+| Ordenação e organização da Aba dicas de Saúde no aplicativo | Gabriela e Fabiana|
+| Refatoração na navegação do app | Gabriel |
+| Alerta para novas dicas de saúde | João Lucas e Paulo |
+| Variáveis de Ambiente no docker-compose.yml | Guilherme Marques e Eduardo Yoshida|
+
 
 ### Dívida
 
