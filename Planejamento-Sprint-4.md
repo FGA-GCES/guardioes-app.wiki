@@ -16,7 +16,6 @@
 | [Sistema de upload de dados sobre síndromes e sintomas](https://github.com/proepidesenvolvimento/guardioes-api/issues/123) |  |
 | [Refatorar e organizar requisições feitas na API com app](https://github.com/proepidesenvolvimento/guardioes-app/issues/178) | |
 | [Revisar a tradução dos textos de todas as telas](https://github.com/proepidesenvolvimento/guardioes-app/issues/126) |  |
-| [Inserção de texto e Organização da aba DICAS](https://github.com/proepidesenvolvimento/guardioes-app/issues/133) | |
 | Criação do endpoint no ruby | |
 | Integração do endpoint no web | |
 | Dockerização do metabase| |
