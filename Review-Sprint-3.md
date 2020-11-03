@@ -8,7 +8,7 @@
 |Contribuir com o que já feito até o momento no repositório do Guardiões| :x: |
 |Ordenação e organização da Aba dicas de Saúde no aplicativo| :white_check_mark: |
 | Refatoração na navegação do app | :x: |
-|Alerta para novas dicas de saúde| :x: |
+|Alerta para novas dicas de saúde| :white_check_mark: |
 |Variáveis de Ambiente no docker-compose.yml| :white_check_mark:  |
 |Configuração inicial da Pipeline de CI da API|  :white_check_mark: |
 |Implementação inicial dos testes|  :white_check_mark: |
