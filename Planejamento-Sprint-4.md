@@ -1,38 +1,32 @@
-# Planejamento Sprint 03
-
-Através da reunião com o PO e os desenvolvedores do Guardiões da Saúde, podemos confirmar o workflow no repositório deles e foi decidido que podemos contribuir com o repositório oficial da aplicação. Ajudaremos na implantação dos dashboards, focando principalmente no front-end da aplicação web, na parte de fazer a parte dos gráficos utilizando o metabase. Continuaremos executando tarefas de configuração e evolução de software livre, trabalhando ainda com configuração de docker, deploy, CI, documentação e testes. Faremos também feedbacks em questão de templates, issues, tags e etc, a pedido dos próprios mantenedores.
-Criaremos um documento de contribuição e teremos reuniões rápidas toda semana a princípio com o João Gabriel, um dos desenvolvedores do Guardiões. 
+# Planejamento Sprint 04
 
 ## Tamanho da Sprint
 
 |Início|Término|Duração|
 |:--:|:--:|:--:| 
-|20/10|29/10|10 dias|
+|03/11|12/11|10 dias|
 
 ## Pareamentos
 
-* Guilherme Marques e Eduardo Yoshida
-* Gabriela e Fabiana
-* João Lucas e Paulo
-* Eduardo Yoshida, João Pedro e Max
 
 ## Objetivos
 
 |Issue|Assign|
 |:--:|:--:|
-| Sistema de upload de dados sobre síndromes e sintomas |  |
-| Refatorar e organizar requisições feitas na API com app | |
-| Revisar a tradução dos textos de todas as telas |  |
-| Recuperação de Senha |  |
-| Inserção de texto e Organização da aba DICAS | |
+| [Sistema de upload de dados sobre síndromes e sintomas](https://github.com/proepidesenvolvimento/guardioes-api/issues/123) |  |
+| [Refatorar e organizar requisições feitas na API com app](https://github.com/proepidesenvolvimento/guardioes-app/issues/178) | |
+| [Revisar a tradução dos textos de todas as telas](https://github.com/proepidesenvolvimento/guardioes-app/issues/126) |  |
+| [Inserção de texto e Organização da aba DICAS](https://github.com/proepidesenvolvimento/guardioes-app/issues/133) | |
+| Criação do endpoint no ruby | |
+| Integração do endpoint no web | |
+| Dockerização do metabase| |
+| Criação dos Gráficos| |
 
 ### Dívida
 
 |Issue|Assign|
 |:--:|:--:|
-|Integrar o metabase||
-|Contribuir com o que já feito até o momento no repositório do Guardiões|  |
-|Refatoração na navegação do app| |
+|Contribuir com o que já feito até o momento no repositório do Guardiões| Todos |
 
 ### Issues Acrescentadas Durante a Sprint
 
@@ -57,4 +51,4 @@ Um dos integrantes está com suspeita do novo coronavírus e caso de sua situaç
 
 | Descrição | Autor | Data |
 |:--:|:--:|:--:|
-|Criação do Documento | João Lucas | 20/10/2020 |
+|Criação do Documento | João Lucas | 03/11/2020 |
