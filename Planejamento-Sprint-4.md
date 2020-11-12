@@ -16,7 +16,7 @@
 
 |Issue|Assign|
 |:--:|:--:|
-| [Sistema de upload de dados sobre síndromes e sintomas](https://github.com/proepidesenvolvimento/guardioes-api/issues/123) | João Pedro e Paulo  |
+| Fazer novos testes da API | João Pedro e Paulo  |
 | [Refatorar e organizar requisições feitas na API com app](https://github.com/proepidesenvolvimento/guardioes-app/issues/178) | Guilherme Marques |
 | [Revisar a tradução dos textos de todas as telas](https://github.com/proepidesenvolvimento/guardioes-app/issues/126) | Gabriela e Max |
 | Criação do endpoint no ruby | Ícaro |
