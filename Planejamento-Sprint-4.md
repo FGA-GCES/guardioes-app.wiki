@@ -19,6 +19,7 @@
 | Fazer novos testes da API | João Pedro e Paulo  |
 | [Refatorar e organizar requisições feitas na API com app](https://github.com/proepidesenvolvimento/guardioes-app/issues/178) | Guilherme Marques |
 | [Revisar a tradução dos textos de todas as telas](https://github.com/proepidesenvolvimento/guardioes-app/issues/126) | Gabriela e Max |
+| Melhorias no Pipeline da API | Andrew |
 | Criação do endpoint no ruby | Ícaro |
 | Integração do endpoint no web | Gabriel |
 | Dockerização do metabase| Eduardo Yoshida |
