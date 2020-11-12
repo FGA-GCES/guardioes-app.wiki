@@ -29,7 +29,7 @@
 |Tarefa| Razão|
 |:--:|:--:|
 |Refatorar e organizar requisições feitas na API com app| O Guilherme Marques não confirmou se terminou a issue e não há evidências nos repositórios que está pronto|
-|Criação dos Gráficos|  |
+|Criação dos Gráficos| A issue por padrão já previa ser muito complexa, por esse motivo a issue contém 3 assigns, tivemos problemas técnicos com a máquinas de dois dos membros e também pelo consumo de memória ao rodar a aplicação |
 
 ## Histórico de revisão
 
