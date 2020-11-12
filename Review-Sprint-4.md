@@ -35,4 +35,4 @@
 
 | Descrição | Autor | Data |
 |:--:|:--:|:--:|
-|Criação do Documento | João Lucas | 29/10/2020 |
+|Criação do Documento | João Lucas | 12/11/2020 |
