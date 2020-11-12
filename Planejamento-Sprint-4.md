@@ -8,7 +8,7 @@
 
 ## Pareamentos
 
-* João Lucas e Fabiana
+* João Lucas, Fabiana e Max
 * João Pedro e Paulo
 * Gabriela e Max 
 
@@ -18,12 +18,12 @@
 |:--:|:--:|
 | Fazer novos testes da API | João Pedro e Paulo  |
 | [Refatorar e organizar requisições feitas na API com app](https://github.com/proepidesenvolvimento/guardioes-app/issues/178) | Guilherme Marques |
-| [Revisar a tradução dos textos de todas as telas](https://github.com/proepidesenvolvimento/guardioes-app/issues/126) | Gabriela e Max |
+| [Revisar a tradução dos textos de todas as telas](https://github.com/proepidesenvolvimento/guardioes-app/issues/126) | Gabriela  |
 | Melhorias no Pipeline da API | Andrew |
-| Criação do endpoint no ruby | Ícaro |
+| [Criação do endpoint no ruby](https://github.com/proepidesenvolvimento/guardioes-web/issues/124) | Ícaro |
 | Integração do endpoint no web | Gabriel |
 | Dockerização do metabase| Eduardo Yoshida |
-| Criação dos Gráficos| João Lucas e Fabiana |
+| [Criação dos Gráficos](https://github.com/proepidesenvolvimento/guardioes-web/issues/140)| Fabiana, João Lucas e Max |
 
 ### Dívida
 
