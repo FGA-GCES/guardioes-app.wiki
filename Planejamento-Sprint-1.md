@@ -22,7 +22,7 @@ Com o objetivo de começar a entender melhor a aplicação, o time optou por  co
 |Issue|Assign|
 |:--:|:--:|
 |Configuração inicial do Pipeline de CI | Andrew, Fabiana e Gabriela |
-|Revisão do Docker| Eduardo Yoshida e Paulo|
+|[Revisão do Docker](https://github.com/FGA-GCES/guardioes-api/issues/2)| Eduardo Yoshida e Paulo|
 |Diagramas iniciais| Fabiana e João Lucas |
 |Estudo do Kibana - Dashboard | Gabriel e Ícaro |
 |Estudo do safepath | Guilherme Marques e Wictor |
