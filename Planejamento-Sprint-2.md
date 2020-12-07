@@ -26,7 +26,7 @@ Com o objetivo de começar a entender melhor as features a serem implementadas, 
 |:--:|:--:|
 |Verificar viabilidade técnica do metabase| Gabriel e Ícaro|
 |Estudo das tecnologias| Todos|
-|Implementação do docker para testes| Eduardo e Paulo |
+|[Implementação do docker para testes](https://github.com/FGA-GCES/guardioes-api/issues/6)| Eduardo e Paulo |
 |Definir workflow com equipe do guardiões sobre contribuições e PR’s | Todos |
 | Organizar Wiki da disciplina com as issues e planejamento |Fabiana e João Lucas|
 | Proposta de implementação técnica MetaBase e Safepath | Paulo, Eduardo, Guilherme, Ícaro e Gabriel |
