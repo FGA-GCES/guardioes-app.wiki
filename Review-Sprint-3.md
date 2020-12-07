@@ -32,6 +32,7 @@
 |Integrar o metabase| Ainda está em desenvolvimento, é uma tarefa muito grande e já estava prevista demorar mais de uma sprint para concluir, mas foi dockerizado o metabase e foi possível integrar com o guardiões-web mas ainda está em rascunho, a outros gargalos para desenvolver|
 |Contribuir com o que já feito até o momento no repositório do Guardiões| Ainda temos dúvidas pendentes em relação a isso, como não foi possível fazer uma reunião com  João Gabriel essa sprint, decidimos conversar com a professora Carla|
 |Alerta para novas dicas de saúde| Por questão de dificuldades técnicas, não foi possível terminar a issue a tempo |
+| Navegação do app | A navegação do app não foi feita devido aos riscos de problemas de configuração, dado que a versão atual do react navigation no app é muito antiga (versão 2) e a versão mais atual (versão 5) do react navigation foi totalmente refeita para dar suporte ao TypeScript, podendo ocasionar problemas com as dependências e configurações que já existem no projeto. |
 
 ## Histórico de revisão
 
