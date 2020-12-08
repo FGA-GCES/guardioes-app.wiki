@@ -20,7 +20,7 @@ Criaremos um documento de contribuição e teremos reuniões rápidas toda seman
 
 |Issue|Assign|
 |:--:|:--:|
-| Criar documento de contribuição | Todos |
+| Criar documento de contribuição | João Lucas |
 | Estudo do metabase | Todos |
 | Integrar o metabase | Ícaro |
 | Contribuir com o que já feito até o momento no repositório do Guardiões | Todos |
