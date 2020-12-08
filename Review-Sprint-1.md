@@ -14,7 +14,7 @@
 |Tarefas|
 |:--:|
 | [Revisão do Docker](https://github.com/FGA-GCES/guardioes-api/pull/3) |
-|Documentação do repositório|
+|[Documentação do repositório](https://github.com/FGA-GCES/guardioes-app/pull/3)|
 |Estudo do Kibana - Dashboard|
 |Estudo do safepath |
 
