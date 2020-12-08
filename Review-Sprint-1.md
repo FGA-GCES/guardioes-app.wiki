@@ -13,7 +13,7 @@
 
 |Tarefas|
 |:--:|
-| Revisão do Docker |
+| [Revisão do Docker](https://github.com/FGA-GCES/guardioes-api/pull/3) |
 |Documentação do repositório|
 |Estudo do Kibana - Dashboard|
 |Estudo do safepath |
