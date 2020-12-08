@@ -21,12 +21,12 @@ Com o objetivo de começar a entender melhor a aplicação, o time optou por  co
 
 |Issue|Assign|
 |:--:|:--:|
-|Configuração inicial do Pipeline de CI | Andrew, Fabiana e Gabriela |
+|[Configuração inicial do pipeline de CI](https://github.com/FGA-GCES/guardioes-app/issues/2) | Andrew, Fabiana e Gabriela |
 |[Revisão do Docker](https://github.com/FGA-GCES/guardioes-api/issues/2)| Eduardo Yoshida e Paulo|
 |Diagramas iniciais| Fabiana e João Lucas |
-|Estudo do Kibana - Dashboard | Gabriel e Ícaro |
-|Estudo do safepath | Guilherme Marques e Wictor |
-|Implementação inicial dos testes | João Pedro, Max e Weiller |
+|[Estudo do Kibana - Dashboard](https://github.com/FGA-GCES/guardioes-api/issues/4) | Gabriel e Ícaro |
+|[Estudo Safepath](https://github.com/FGA-GCES/guardioes-api/issues/7) | Guilherme Marques e Wictor |
+|[Implementação inicial dos testes](https://github.com/FGA-GCES/guardioes-api/issues/5) | João Pedro, Max e Weiller |
 
 ### Dívida
 
