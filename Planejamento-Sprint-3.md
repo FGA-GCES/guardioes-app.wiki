@@ -27,7 +27,7 @@ Criaremos um documento de contribuição e teremos reuniões rápidas toda seman
 | Ordenação e organização da Aba dicas de Saúde no aplicativo | Gabriela e Fabiana|
 | Refatoração na navegação do app | Gabriel |
 | Alerta para novas dicas de saúde | João Lucas e Paulo |
-| Variáveis de Ambiente no docker-compose.yml | Guilherme Marques e Eduardo Yoshida|
+| [Variáveis de Ambiente no docker-compose.yml](https://github.com/FGA-GCES/guardioes-api/issues/8) | Guilherme Marques e Eduardo Yoshida|
 
 
 ### Dívida
